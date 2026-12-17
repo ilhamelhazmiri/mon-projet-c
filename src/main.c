@@ -29,6 +29,7 @@ int main()
     y = 3;
     printf("\nNouvelles valeurs : x = %d, y = %d\n", x, y);
     printf("Addition : %d + %d = %d\n", x, y, addition(x, y));
+    printf("\nTest du workflow Git\n");
 
     return 0;
 }
